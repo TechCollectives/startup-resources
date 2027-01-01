@@ -244,6 +244,7 @@ Business plan](https://www.amazon.com/dp/B005FLODJ8/r)
 * [One Simple Idea for Startups](https://youtu.be/6csI0dZzFRQ)
 * [Pretotype - Build the Right It](https://youtu.be/3sUozPcH4fY)
 * [Turn Your Ideas into Goldmines](https://youtu.be/MLKcJf9kIOA)
+* [Feedvote](https://feedvote.app) - Customer feedback boards, feature voting, public roadmaps, and changelogs.
 ## Incubators & Accelerators
 * [Connecting startups with Accelerators](https://www.f6s.com/) ***
 * [Incubator Blogger, Mark Long](https://incubatorblogger.wordpress.com/)
