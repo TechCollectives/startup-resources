@@ -2,6 +2,7 @@
 A curated list of resources especially for people who are looking to run a startup in the future.
 ## Blogs
 * [The Startup Toolkit](http://thestartuptoolkit.com/blog/)
+* [WhiteLabelSaaS](https://whitelabelsaas.io) - Curated directory and agency playbook comparing 90+ white-label SaaS platforms with wholesale margin math
 * [The most dangerous writing prompt app](https://www.squibler.io/dangerous-writing-prompt-app)
 * [Patent Law, IP](https://www.goldsteinpatentlaw.com/blog/) *****
 
